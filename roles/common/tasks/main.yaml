@@ -14,7 +14,7 @@
 
 - name: msg-3
   debug:
-    msg: "Hi from MSG-3"
+    msgg: "Hi from MSG-3"
   #when: OS == "RedHat"
 
 - name: msg-4
