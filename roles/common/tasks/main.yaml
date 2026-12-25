@@ -4,7 +4,7 @@
 
 - name: msg-2
   debug:
-    msg: "Hi from MSG-2 "
+    msg: "Hi from MSG-2 {{ item }}"
   tags:
   - hi
 
@@ -15,7 +15,7 @@
 - name: msg-3
   debug:
     msg: "Hi from MSG-3"
-  #when: OS == "RedHat"
+  #when: OS == "RedHat" by default it will have redhat value because we have defined in vars/main.yaml of role-1
 
 - name: msg-4
   debug:
