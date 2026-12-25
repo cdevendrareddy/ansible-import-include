@@ -13,7 +13,7 @@
 #     OS: "Debian"
 
 - name: msg-3
-  debugg:
+  debug:
     msg: "Hi from MSG-3"
   #when: OS == "RedHat"
 
